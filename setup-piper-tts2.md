@@ -1,0 +1,1 @@
+`echo '{text to speech}' | \ ./piper/piper --model en_GB-semaine-medium.onnx --output_file {name file}.wav`
