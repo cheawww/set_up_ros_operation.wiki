@@ -13,3 +13,8 @@ path to map
 open rviz
 
 `roslaunch turtlebot_rviz_launchers view_navigation.launch`
+
+
+## set up piper tts
+
+`echo '{text to speech}' | \ ./piper/piper --model en_GB-semaine-medium.onnx --output_file {name file}.wav`
