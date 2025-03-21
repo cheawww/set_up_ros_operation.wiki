@@ -17,8 +17,7 @@ open rviz
 
 ## set up piper tts
 
-echo '{text to speech}' | \
-  ./piper/piper --model en_GB-semaine-medium.onnx --output_file {file name}.wav
+echo '{text to speech}' | ./piper/piper --model en_GB-semaine-medium.onnx --output_file {file name}.wav
 
 
 openc camera
