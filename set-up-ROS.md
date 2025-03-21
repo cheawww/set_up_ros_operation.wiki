@@ -18,3 +18,8 @@ open rviz
 ## set up piper tts
 
 `echo '{text to speech}' | \ ./piper/piper --model en_GB-semaine-medium.onnx --output_file {name file}.wav`
+
+
+openc camera
+
+`roslaunch usb_cam usb_cam-test.launch`
